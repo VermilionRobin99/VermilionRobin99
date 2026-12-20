@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hello world, I'm VermilionRobin99 ⚡
 
-<!--
-**VermilionRobin99/VermilionRobin99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hobbyist developer who is never far from manga
 
-Here are some ideas to get you started:
+> Howdy! Network engineer — OCaml — learning Mandarin 🏔️ 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- clean code
+- side projects
+- self-hosting
+
+### Right now
+
+- 📚 Learning Perl and R
+- 🧪 Exploring APIs
+- 🔨 Building a weekend experiment
+
+### Away from the keyboard
+
+- Loves swimming and dogs
+- Weekends are for side projects and long walks
+
+### Quick intro
+
+- 🔭 Currently building a notes app
+- 🌱 Learning Lithuanian and Catalan
+- 📍 Based in Leipzig Germany
+
+_That's all for now — have a great day._
